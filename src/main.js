@@ -321,7 +321,7 @@
   if (SITE.contact) {
     const href = /^(https?:|mailto:)/.test(SITE.contact) ? SITE.contact : null;
     $("#contact").innerHTML = href
-      ? `<p><a class="copy" href="${esc(href)}" rel="noopener" target="_blank">${esc(SITE.contactLabel || SITE.contact.replace(/^mailto:/, ""))}</a></p>`
+      ? `<p class="muted">Ikuti dan hubungi REX LABS di TikTok.</p><p><a class="btn btn--solid" href="${esc(href)}" rel="noopener" target="_blank">${esc(SITE.contactLabel || SITE.contact.replace(/^mailto:/, ""))} <span class="arrow" aria-hidden="true">↗</span></a></p>`
       : `<p>${esc(SITE.contact)}</p>`;
   }
 
