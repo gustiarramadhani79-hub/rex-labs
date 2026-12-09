@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>REX LABS — Independent Software Studio</title>
+<meta name="description" content="REX LABS adalah studio software independen. Temukan dan unduh aplikasi Android buatannya, mulai dari GLASSY Keyboard: keyboard offline tanpa izin internet.">
+<meta name="theme-color" content="#050505">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:title" content="REX LABS — Software, without the noise.">
+<meta property="og:description" content="Studio software independen. Aplikasi Android yang dibuat dengan tujuan jelas, mulai dari GLASSY Keyboard.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/inter-display-semibold.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="src/styles.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip" href="#aplikasi">Lewati ke aplikasi</a>
+
+<header class="nav" id="nav">
+  <div class="wrap nav__in">
+    <a class="brand" href="#home" aria-label="REX LABS, ke awal halaman">REX<span>LABS</span></a>
+    <nav class="nav__links" id="menu" aria-label="Navigasi utama">
+      <a href="#aplikasi" data-nav="aplikasi">Aplikasi</a>
+      <a href="#tentang" data-nav="tentang">Tentang</a>
+      <a href="#informasi" data-nav="informasi">Informasi</a>
+    </nav>
+    <button class="nav__toggle" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Buka menu">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <!-- HOME -->
+  <section class="hero" id="home" aria-labelledby="heroTitle">
+    <div class="wrap hero__in">
+      <p class="mono hero__kicker" data-hero="1">REX LABS &nbsp;/&nbsp; INDEPENDENT SOFTWARE STUDIO</p>
+      <h1 class="hero__title" id="heroTitle">
+        <span class="mask"><span class="mask__in" style="--d:0">SOFTWARE,</span></span>
+        <span class="mask"><span class="mask__in serif" style="--d:1">without the</span></span>
+        <span class="mask"><span class="mask__in" style="--d:2">NOISE.</span></span>
+      </h1>
+      <div class="hero__foot">
+        <p class="hero__lead" data-hero="2">Software independen, dibuat dengan teliti untuk pengalaman digital yang bermakna.</p>
+        <div class="hero__cta" data-hero="3">
+          <a class="btn btn--solid" href="#aplikasi">Lihat aplikasi <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <dl class="hero__meta mono" data-hero="4">
+        <div><dt>Platform</dt><dd>Android</dd></div>
+        <div><dt>Rilis terbaru</dt><dd id="heroRelease">—</dd></div>
+        <div><dt>Prinsip</dt><dd>Offline, privat, ringkas</dd></div>
+      </dl>
+      <a class="scroll mono" href="#aplikasi" data-hero="5"><span class="scroll__line" aria-hidden="true"></span>Gulir</a>
+    </div>
+    <div class="hero__rule" aria-hidden="true"></div>
+  </section>
+
+  <!-- 1. APLIKASI -->
+  <section class="sec" id="aplikasi" aria-labelledby="appsTitle">
+    <div class="wrap">
+      <header class="sec__head" data-reveal>
+        <p class="mono eyebrow">Aplikasi</p>
+        <h2 id="appsTitle">OUR APPLICATIONS</h2>
+        <p class="sec__sub">Tools and experiences built with purpose.</p>
+      </header>
+      <div id="apps" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- 2. TENTANG -->
+  <section class="sec sec--alt" id="tentang" aria-labelledby="aboutTitle">
+    <div class="wrap about">
+      <header class="about__head" data-reveal>
+        <p class="mono eyebrow">Tentang REX LABS</p>
+        <h2 id="aboutTitle">BEHIND THE<br><span class="serif">software.</span></h2>
+        <p class="about__lead">REX LABS adalah inisiatif pengembangan software independen yang fokus membuat pengalaman digital yang berguna, tertata, dan berfungsi.</p>
+      </header>
+      <ol class="principles">
+        <li data-reveal><span class="mono">01</span><h3>Purpose</h3><p>Setiap fitur harus punya alasan untuk ada.</p></li>
+        <li data-reveal><span class="mono">02</span><h3>Simplicity</h3><p>Antarmuka yang mudah dipahami, tanpa kerumitan yang tidak perlu.</p></li>
+        <li data-reveal><span class="mono">03</span><h3>Privacy</h3><p>Menghormati privasi pengguna dan terbuka tentang cara kerja aplikasi.</p></li>
+        <li data-reveal><span class="mono">04</span><h3>Quality</h3><p>Mengutamakan keandalan, kemudahan pakai, dan perbaikan yang terus berjalan.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 3. INFORMASI -->
+  <section class="sec" id="informasi" aria-labelledby="infoTitle">
+    <div class="wrap">
+      <header class="sec__head" data-reveal>
+        <p class="mono eyebrow">Informasi</p>
+        <h2 id="infoTitle">INFORMATION</h2>
+        <p class="sec__sub">Yang perlu kamu ketahui sebelum memasang.</p>
+      </header>
+      <div class="info">
+        <article class="info__row" data-reveal>
+          <h3>Cara memasang APK</h3>
+          <div>
+            <ol class="steps">
+              <li>Unduh file APK dari halaman Aplikasi.</li>
+              <li>Buka file itu. Android akan meminta izin memasang dari sumber ini (browser atau aplikasi file yang kamu pakai). Izinkan.</li>
+              <li>Ketuk <strong>Pasang</strong>. Jika muncul peringatan Play Protect karena aplikasi tidak berasal dari toko, kamu yang memutuskan untuk melanjutkan atau tidak.</li>
+              <li>Untuk keyboard: buka Pengaturan, aktifkan keyboard itu, lalu pilih sebagai keyboard yang dipakai.</li>
+            </ol>
+          </div>
+        </article>
+        <article class="info__row" data-reveal>
+          <h3>Versi Android</h3>
+          <div><p>GLASSY Keyboard membutuhkan <strong>Android 8.0 atau lebih baru</strong>. Diuji di Android 15, pada emulator dan satu perangkat nyata. Perangkat dan versi lain belum diuji.</p></div>
+        </article>
+        <article class="info__row" data-reveal>
+          <h3>Pembaruan</h3>
+          <div><p>Pembaruan dilakukan dengan mengunduh versi baru dari halaman ini. Versi baru menimpa yang lama selama ditandatangani dengan kunci yang sama. Versi uji coba lebih awal yang memakai kunci lain harus dihapus dulu sebelum memasang versi ini. Aplikasi tidak memeriksa pembaruan sendiri karena tidak memakai internet.</p></div>
+        </article>
+        <article class="info__row" data-reveal>
+          <h3>Privasi</h3>
+          <div>
+            <p>GLASSY Keyboard tidak meminta izin internet, tidak merekam ketikan, dan tidak mengirim teks yang kamu ketik. Kamu bisa memeriksanya sendiri: di Pengaturan Android, lihat info aplikasi dan daftar izinnya. Riwayat clipboard mati secara bawaan, dan baru menyimpan sesuatu di perangkat setelah kamu menyalakannya.</p>
+            <p>Halaman ini tidak memakai pelacak, cookie, atau font dari pihak lain.</p>
+          </div>
+        </article>
+        <article class="info__row" data-reveal>
+          <h3>Verifikasi file</h3>
+          <div><p>Setiap aplikasi menampilkan ukuran file dan checksum SHA-256 sebelum diunduh. Setelah mengunduh, kamu bisa membandingkan checksum itu dengan file yang kamu dapat. Ini hanya memastikan file tidak berubah dalam perjalanan. Ini bukan sertifikasi keamanan.</p></div>
+        </article>
+        <article class="info__row" data-reveal>
+          <h3>Keamanan</h3>
+          <div><p class="disclaimer">REX LABS menyediakan aplikasi yang dikembangkan secara independen. Pengguna sebaiknya memeriksa detail aplikasi, kompatibilitas, dan izin yang diminta sebelum memasang APK apa pun, dan hanya memasang APK dari sumber yang dipercaya.</p></div>
+        </article>
+        <article class="info__row" data-reveal>
+          <h3>Kontak</h3>
+          <div id="contact"><p class="muted">Belum tersedia.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div class="foot__brand">
+      <p class="foot__name">REX LABS</p>
+      <p class="mono">SOFTWARE, WITHOUT THE NOISE.</p>
+    </div>
+    <nav class="foot__nav" aria-label="Navigasi footer">
+      <a href="#home">Home</a><a href="#aplikasi">Aplikasi</a><a href="#tentang">Tentang</a><a href="#informasi">Informasi</a>
+    </nav>
+    <div class="foot__meta mono">
+      <span>Independent Software Studio</span>
+      <span>Dikembangkan oleh <span id="developer">REX LABS</span></span>
+      <span>© <span id="year">2026</span> REX LABS</span>
+    </div>
+  </div>
+  <p class="wrap foot__credit">Font: Inter, Crimson Text, dan Anonymous Pro (SIL Open Font License), disajikan dari situs ini. Daftar kata di GLASSY Keyboard: FrequencyWords oleh Hermit Dave, CC BY-SA 4.0.</p>
+</footer>
+
+<!-- Detail of one application -->
+<dialog class="modal" id="detail" aria-labelledby="detailTitle"></dialog>
+<!-- Step before a download -->
+<dialog class="modal modal--small" id="confirm" aria-labelledby="confirmTitle"></dialog>
+
+<script src="src/data/apps.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
