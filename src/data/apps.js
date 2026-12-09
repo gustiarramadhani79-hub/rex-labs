@@ -15,7 +15,8 @@ window.REX_SITE = {
   studio: "Independent Software Studio",
   developer: "REX LABS",
   // Contact is left empty on purpose: nothing is invented. Put an address or link here when there is one.
-  contact: null,
+  contact: "https://www.tiktok.com/@rexfemboy",
+  contactLabel: "TikTok @rexfemboy",
 };
 
 window.REX_APPS = [

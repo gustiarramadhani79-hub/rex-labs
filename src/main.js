@@ -321,7 +321,7 @@
   if (SITE.contact) {
     const href = /^(https?:|mailto:)/.test(SITE.contact) ? SITE.contact : null;
     $("#contact").innerHTML = href
-      ? `<p><a class="copy" href="${esc(href)}" rel="noopener">${esc(SITE.contact.replace(/^mailto:/, ""))}</a></p>`
+      ? `<p><a class="copy" href="${esc(href)}" rel="noopener" target="_blank">${esc(SITE.contactLabel || SITE.contact.replace(/^mailto:/, ""))}</a></p>`
       : `<p>${esc(SITE.contact)}</p>`;
   }
 
