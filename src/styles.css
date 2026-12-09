@@ -289,3 +289,10 @@ ol, ul { padding: 0; list-style: none; }
   *, *::before, *::after { animation-duration: .001ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; transition-delay: 0s !important; }
   .scroll__line::after { display: none; }
 }
+
+/* VirusTotal proof */
+.proof { margin: 18px 0; max-width: 44rem; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.proof summary { cursor: pointer; padding: 14px 0; color: var(--text); font: 400 .875rem/1.4 var(--mono); letter-spacing: .04em; }
+.proof figure { margin: 0 0 16px; }
+.proof img { display: block; width: 100%; max-width: 360px; height: auto; border: 1px solid var(--line); }
+.proof figcaption { margin-top: 10px; font-size: .8125rem; }
