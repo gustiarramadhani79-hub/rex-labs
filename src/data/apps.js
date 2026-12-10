@@ -60,7 +60,7 @@ window.REX_APPS = [
     ],
     changelog: [
       { version: "1.0.0-rc18", date: "2026-12-10", notes: "Tampilan baru yang lebih tenang (kaca gelap, ikon garis, kartu berkelompok) dan animasi menu yang lebih halus dan pelan. Kunci tanda tangan diganti: rc17 harus di-uninstall dulu sebelum memasang rc18 (pengaturan akan hilang). Update berikutnya bisa menimpa langsung." },
-      { version: "1.0.0-rc18", date: "2026-12-09", notes: "Direct Boot: keyboard bisa menyala sebelum layar dibuka. Saran kata berikutnya (rc16)." },
+      { version: "1.0.0-rc17", date: "2026-12-09", notes: "Direct Boot: keyboard bisa menyala sebelum layar dibuka. Saran kata berikutnya (rc16)." },
       { version: "1.0.0-rc15", date: "2026-12-08", notes: "Build pertama yang ditandatangani dengan kunci rilis. Update berikutnya bisa menimpa langsung." },
       { version: "1.0.0-rc14", date: "2026-12-08", notes: "Build rilis yang dioptimalkan dan lebih kecil." },
       { version: "1.0.0-rc10 sampai rc13", date: "2026-12-08", notes: "Animasi pembuka, bar menu yang kenyal, dan perpindahan halaman yang lebih ringan." },
